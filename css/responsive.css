@@ -1,5 +1,5 @@
 /* MAIN */
-@media screen and(min-width:768px) {
+@media screen and (min-width: 768px) {
   main {
     padding: 50px;
     background-color: #f6f5f3;
@@ -9,5 +9,24 @@
 
   #topbar {
     justify-content: flex-start;
+    font-size: 24px;
+  }
+
+  .quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .quick-notes li {
+    width: 50%;
+  }
+  .btn {
+    padding: 8px 50px;
+  }
+  img {
+    float: left;
+  }
+  .recipe-origin {
+    display: inline-block;
   }
 }
