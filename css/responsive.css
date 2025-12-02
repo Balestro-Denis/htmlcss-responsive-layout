@@ -1,0 +1,13 @@
+/* MAIN */
+@media screen and(min-width:768px) {
+  main {
+    padding: 50px;
+    background-color: #f6f5f3;
+    padding: 20px;
+    min-height: calc(100vh - 70px);
+  }
+
+  #topbar {
+    justify-content: flex-start;
+  }
+}
